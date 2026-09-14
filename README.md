@@ -21,6 +21,14 @@ I am highly motivated, always eager to learn new technologies quickly, and I thr
 
 ## Key Projects  
 
+### Whack Attack! — Camera-Controlled Mobile Game
+I'm developing a mobile arcade game where players use hand movements to defeat incoming ninjas and avoid dynamite. The project began as a browser prototype and now has a Unity/C# test port targeting Android and iOS.
+
+- Four game modes, six environments, escalating waves, and aura/dagger controls.
+- Native tracking integrations using MediaPipe on Android and Apple Vision on iOS.
+- Shared collision and smoothing logic, with safeguards for lost or stale tracking.
+- Current focus: validating the Unity build and hand-tracking performance on real phones. The native version is not yet device-verified.
+
 ### SteeringNet (Dissertation Project)  
 Developed an **evolutionary artificial neural network** (EANN) from scratch in Unity (C#) to explore **deep learning–based obstacle avoidance** for self-driving vehicles.  
 - Built a custom simulation environment  
